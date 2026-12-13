@@ -47,8 +47,10 @@ This skill supports fresh graduates, early-career candidates and experienced app
 
 This skill may use these Agensi tools when they are present in the skill's enabled tool list:
 
-- **Indeed Search jobs** — search job listings on Indeed using the target role, skills and location.
-- **Search the open web with Google** — discover public job postings, employer career pages, Google-indexed job results and public startup job pages.
+- **Indeed Search jobs** — discover job listings on Indeed using the target role, skills and location.
+- **Indeed Get job detail** — retrieve fuller details for selected Indeed listings before matching or presenting them.
+- **AnyAPI Google Jobs** — search Google Jobs listings where this tool is enabled on the listing.
+- **Search the open web with Google** — research employer career pages, public company information and startup career pages; use it as web search, not as proof that a vacancy is active.
 
 If a named tool is unavailable in the enabled tool list, do not pretend to have used it. Use another available approved source or ask the user to provide job links. Agensi tool availability and prices can change. Do not write tool prices into reports.
 
@@ -91,7 +93,9 @@ Do not infer proficiency from a tool name appearing once. Use labels such as "ba
 
 Before searching, confirm the target role or role family and location if either is missing.
 
-Use **Indeed Search jobs** for direct Indeed job discovery. Send focused search terms that combine job title, seniority and location. Use separate searches for materially different role families rather than one overly broad query.
+Use **Indeed Search jobs** for Indeed job discovery. Send focused search terms that combine job title, seniority and location. Use separate searches for materially different role families rather than one overly broad query. For promising results, use **Indeed Get job detail** to retrieve the full posting before evaluating it. Do not call the detail tool for every result; shortlist first to control cost.
+
+Use **AnyAPI Google Jobs** for Google Jobs discovery when it is attached to the listing. Treat its output as Google Jobs results, not as an independently verified employer status.
 
 Use **Search the open web with Google** for:
 - Employer career pages and direct application links
